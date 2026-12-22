@@ -54,7 +54,7 @@ def main() -> None:
         tools=tools,
     )
 
-    chat = client.chats.create(model="gemini-2.5-flash", config=config)
+    chat = client.chats.create(model="gemini-3.5-flash-lite", config=config)
 
     print("Fake Phone Assistant ready. Type 'exit' to quit.")
     print('Try: set alarm for 7 am')
